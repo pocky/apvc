@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    max-width: 600px;
+    width: 100%;
+}
+
+h1 {
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #666;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.upload-section {
+    margin-bottom: 20px;
+}
+
+.dropzone {
+    border: 3px dashed #ddd;
+    border-radius: 8px;
+    padding: 60px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.dropzone:hover,
+.dropzone.drag-over {
+    border-color: #667eea;
+    background-color: #f8f9ff;
+}
+
+.dropzone-content {
+    pointer-events: none;
+}
+
+.upload-icon {
+    color: #667eea;
+    margin-bottom: 16px;
+}
+
+.dropzone-text {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.dropzone-or {
+    color: #999;
+    margin: 16px 0;
+}
+
+.btn-select {
+    background-color: #667eea;
+    color: white;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    pointer-events: all;
+}
+
+.btn-select:hover {
+    background-color: #5568d3;
+}
+
+.options {
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.options label {
+    color: #666;
+}
+
+.options input[type="number"] {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 8px 12px;
+    width: 80px;
+}
+
+.progress-section {
+    margin-top: 30px;
+}
+
+.progress-bar {
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    height: 12px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.progress-fill {
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.progress-text {
+    color: #666;
+    text-align: center;
+    font-size: 14px;
+}
+
+.result-section,
+.error-section {
+    margin-top: 30px;
+}
+
+.success-message,
+.error-message {
+    text-align: center;
+}
+
+.success-icon {
+    color: #10b981;
+    margin-bottom: 16px;
+}
+
+.success-message h2 {
+    color: #10b981;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.success-message p {
+    color: #666;
+    margin-bottom: 24px;
+}
+
+.btn-download {
+    display: inline-block;
+    background-color: #10b981;
+    color: white;
+    padding: 12px 32px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    margin-bottom: 12px;
+}
+
+.btn-download:hover {
+    background-color: #059669;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #667eea;
+    border: 2px solid #667eea;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 8px;
+}
+
+.btn-secondary:hover {
+    background-color: #667eea;
+    color: white;
+}
+
+.error-message p {
+    color: #ef4444;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
